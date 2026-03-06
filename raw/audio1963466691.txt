@@ -1,0 +1,407 @@
+他应该会在我这边留一个备份,就是你接着说
+然后
+他可以找到你一个最喜欢最适合你的blend
+based on五个quiz,五个taste quiz
+然后这样的话
+对于homebrewers不需要去买很多20块钱一袋的咖啡
+可以直接的找到最适合自己的
+然后他会最后连接到一个,比如说amazon link
+如果amazon link市场上没有最匹配你的flavor的blend的话
+那么你也可以request local roasters to customize your roast
+然后这样的话,他其实work for both ways
+both for coffee drinkers and for local roasters
+local roasters这样就知道了你的local demand
+你的market preference和demand
+那么你就可以按照所给的这个所request的
+这个选择然后来request,来给他们的suppliers下单
+然后这样的话就是算是一个中间的bridge
+然后把双方的demand连在一起
+然后coffee roasters又可以就是pull enough requests
+before make the order from their suppliers
+那这样他们就省去了很多wasting的过程
+嗯,酷,酷,感觉很有意思
+谢谢,其中AI的application一个是我用loftbolt这个
+这个来做的website
+然后然后之后口味方面的整合是用LMM甚至JBT
+然后因为有一个问题是现在市场上对于咖啡风味的
+咖啡豆风味的形容全都是语言
+比如说它是巧克力风味
+它是toffee,它是nuts,然后,而这正好是LM所适合的地方,而不是说现在市场上没有说准确的某一种化学元素让你产生50%的巧克力氛围什么那种准确的数字,所以说它的弱点其实就是说可能会不够准确,但是这种不够准确语言的形容又给CHPT带来了很大的方便。
+然后我看看它还能不能用,等一下,我的subscription也停了,那你后面Google map,它是一个Fullstack的App对吧?对,它还好用,我可以给你看一下,可以把这个网站分享给我,是一个Fullstack的,呃,有用户吗?呃,有多少用户?
+我不知道,但是我在最后我们的AI Agents Fair里面拿到了最高的票。
+哦,好棒,这要写,这很重要,这是什么?是学校的那种评价,是吗?对,就是然后会有很多的alumni knife,他们的带的朋友,家人,每个人有那种小,小,小票嘛,然后,嗯,呃,寄到喜欢的可以给给几个,嗯,然后,但是我是最高的。
+哇,你可以写下那个,那个就是什么是什么Fair,然后叫什么名字,那个活动,其实,他们选的都很需要这个。
+也不错,叫AI Fair吧。
+然后,差不多有100个人。嗯,投了你这个箱子。
+哦,不是,是有参,参加这个展示的有100个人,因为我是最高的票。哦,OK,你有,就是看有多少个票吗?
+不是,因为我是一打,OK,没事,问题不大。
+因为每个人是每个人会有8个票。
+所以算快可以给很多人钱,然后我的话可能至少有。
+好吧,我真的没有概念了,不是,所以这个其实我看你这里面写,其实他有点像现在是MAP阶段,然后这个MAP阶段。
+就是因为很多人表示了这个interest对吧
+然后你后面会打算再做什么吗
+有有在做什么吗
+呃我没有了
+ok好的呃这也是自己自己做的吗
+其实还是团队里有别的人
+没有完全是自己做的
+然后我用的是呃
+jammini generate的所有image design
+然后和一些uiux方面都改进
+然后chadgbt做的prompt engineering
+然后然后拉布做的网站
+ok有没有哦这个这个网站还是可以access的
+就是你可以把它放在简历里面相当于
+对嗯
+行
+挺好的
+然后它最后的link应该是
+我认为它实际上是可以的
+你的任务还是可以的
+ok嗯这个其实我有一个小建议
+就可能跟简历没关系你可以录一个
+demo视频放在你的linkedin上
+就是找工作的时候
+我之前有一个就是辅导的同学
+就是他上了一个demo的视频
+他那个在linkedin上
+他就被openAI的reporter联系了
+然后现在面openAI
+我觉得这招还挺好用的
+我要跟你share screen一下
+可以可以好
+对然后就是这样
+其实我做完quiz之后
+然后会给出一个
+比如说我的豆子的配笔
+这样的blend
+然后我有一个小小教程
+比如说
+我的这些豆子
+我把20%挂到马拉
+那么它是什么
+它的纬度它的taste这样
+哇这很好哎
+然后下面会有一些
+就是matching market blend
+然后我就可以
+买它
+ok
+你这个
+你这个一定要拍一个视频
+或什么拍一个demo发到linkedin上
+我觉得对找工作
+就是至少对找工作肯定是有用处的
+别人点开你的linkedin
+会看到一些这种东西就是他就
+比看简历就一下就知道
+这玩意干什么
+真的会点开linkedin看的吗
+我从来没有发过任何东西的linkedin是吗
+一般过了简历之后
+很多recruiter就是会
+会看还有hire manager会看一下那个
+然后这一块是假的
+是不工作的就是说
+假如说我作为coffee drinkers来说
+I made a request
+然后他会说他会有个tracker
+就是是在一个刚request完的阶段啊
+然后是在pooling的阶段
+就是在等的roaster那边
+pool足够的request在那边在roast
+然后
+然后他会confirm完了之后我在
+offline payment
+然后在因为是local roasters
+然后
+就可以直接去paycap之类的
+嗯
+然后我至于是怎么说
+呃
+local roasters
+是我在这里我连接了一个
+google maps的API
+然后可以找到最近的
+最近的
+roasters
+这些细节就还好
+就是简历里面不但是我
+强烈建议你拍一个视频
+你觉得是哪里最
+哪里的点子最酷呃
+就是end to end的吧就是比如说你要
+比如说你要拿这个去创
+startup你怎么你怎么给别人讲
+这东西干什么你就拍一个
+end to end它的流程是怎么用的
+我可以给你发一个就是之前我的
+那个同学
+他他拍的视频
+我问一下他他还是public
+我觉得应该没什么问题share是吧
+他也是自己by code的一个东西
+嗯
+ok然后我们再快速说一下第三个
+这个interactive quiz就是
+就是会有就是
+可以通呀然后这些
+都是呃
+pump engineering就
+嗯是那个
+lovable呃做所有
+前端的对
+我等会也可以用一下你这感觉
+挺有意思的我们再聊一下
+第三个因为我的这个zoom
+好像只能40分钟因为他
+我是免费用户
+对但是那之后可以我来
+我是我是用学校的
+所以可以哦
+ok那我们再聊一下第三
+个就是这个
+嗯这个ai recruiting
+platform这个是完全
+的prototype就是一个
+想法就是说可以取消
+resume的应用然后
+然后你可以
+menu它是一个
+hr talent matching platform
+你可以upload你所有的projects
+无论是assets
+或者是学校的作业什么的
+然后他会自己access这些东西
+然后找出你的skills然后
+同时他在面向公司的时候
+他也会access
+公司的一些所需要的skills
+然后来match到你
+就是一个talent matching platform
+这个也是
+就是也是一个
+有做出mvp来吗
+有做了一个
+假的doesn't work
+的prototype就是一个
+网站然后他会scroll
+我看看哦
+ok
+你的找工作时间线大概是什么样子
+哦你说什么
+你找工作的时间线
+你target的找到工作的时间是什么时候
+或者是你对时间上有没有
+比较紧
+我没有
+我没有肯定是越快越好
+嗯
+然后是在这个这里
+我放在了
+Google doc上面
+这也是要拉包
+做的对吧
+这个的话
+有什么就是他有什么
+比如说你有找人用过
+给过feedback就是比如说你是
+采访过一些人然后得到
+这个想法的
+对我们我们有
+做survey做potential users
+的survey然后确认了
+market need就是大家都说
+什么在找公司
+做的过程中一个是
+就感觉black fox再也没有
+clear back
+然后再就是
+就不知道为什么
+自己感觉完全
+match这个这个
+这个叫什么
+request然后但是就是没有给
+任何的消息然后以及
+就是各种这样的
+feedback然后
+对然后我们
+差不多是
+哦
+20分survey吧
+给同学查询
+然后其中
+其中也有一些
+对其中也有一些hr
+几个
+两三个hr然后
+一些engineer然后一些
+其他
+行业的都有
+你说你们是指
+这个项目除了你之外还有别的
+对这是一个小组项目
+ok他的
+大概team的量是多大
+四个人
+都是就你们分别的
+角色是啥
+嗯
+其实这个idea是我提出来的
+然后
+呃
+我的
+我的话我见了
+survey
+你们的各种问题然后gather这些
+feedback然后
+呃
+designed
+workflow i guess
+对不叫workflow叫
+就是framework
+就是哪个
+叫featured
+有什么featured这种
+和控一下
+明白
+然后其他人呢
+嗯其他人
+这个网站是
+同学A写的
+对同学A做的
+明白
+然后我们还做过一些
+flowchart
+那种示意图就是同学
+其他同学做的
+你们后来有拿这个东西去参加任何
+hexen或者是给真人
+用吗
+有任何feedback吗
+我们最后是有presentation
+ok就是做一个
+course
+对
+我可以找下最后我们的slides
+然后
+包括我也做了market
+research然后competitor
+analysis这样的然后也确实
+没有现在没有一个这样
+可以给job
+candidates jobseekers这样的一个AI
+的平台全都是给hr给
+公司的enterprise facing
+的平台所以我这一块
+其实确实是一个空档
+你有没有可能用他自己生成一个
+你的作品集啊就这个给candidates
+这是给candidates用来match
+他应该适合找什么样的
+工作的吗
+他是双向的
+就是既可以给hr
+就可以给candidates但是他会更主要
+的放在candidates上面
+因为给hr的就是现在
+有很多的competitor
+看他是不是
+一个strong match对于某一个
+jobdescription来说
+ok
+你可以用他
+就是你是不是应该很多人在这工作
+大家毕业的话你可以用
+你可以把这个给他们
+用一下
+可以就现在有很多webcode的东西
+都就是都停留在这个阶段就是
+想法感觉
+挺好然后东西也很快
+能做出来然后就就没了
+所以就是我感觉
+要
+稍微stand out一点的话就是
+得有一些后面的
+东西比如积累了一些自己的数据
+积累了一些自己的客户
+员
+这种所以如果你的时间现在不是特别
+紧的话我觉得还是可以把这些
+再做一做一般有几个方式
+一个是
+就是你自己去
+找用户
+然后去迭代他迭代几个版本
+先试一下第二个是
+就拿他去参加一些hacksong之类的
+就那个里面也会有很多人
+就是去互相用对方的产品
+给意见然后也有一些
+你就可以从里面知道到底
+大家对这个反馈怎么样已经
+会遇到什么实际的问题
+hacksong是一个方式然后第三
+个就是也是就是发到
+linkedin或者twitter上面
+看看
+也会找到一些对这些感兴趣
+的人他们有的人可能
+就是hr之类的
+所以我觉得如果你的时间现在不是特别紧
+我还是建议你弄一下这种东西
+就除了简历之外
+嗯
+然后我们最后一点时间
+我想再介绍一下我之前的工作
+好
+然后我的title是
+internal sales consultant
+我会对接
+financial
+devisers和我们的carriers
+他们之间给出的这种
+投资产品金融理财
+产品然后
+找出就是
+最适合客户demand和
+情况的产品然后再
+把他们的卖点整理出来然后
+呃
+给我的financial providers讲解
+或者说是
+就是告诉卖点是什么
+对然后所以说跟product
+related is quite product related
+but it's not like tech product
+是financial product
+那这也是就是一个inter
+什么哦是一种
+这个确实
+一定要写
+没事可以
+然后把它按pm的方式来整理一下
+好
+嗯然后包括最后
+离职也是觉得
+这个工作如果想要做得更好的话
+其实就不是说关于analysing
+是关于sales
+就是口头好然后
+感觉我短期的并不想培养这方面的能力
+所以离开了不过也确实
+学到了很多关于美国理财方面
+的这种概念所以
+也不一样
+嗯
+然后最后两个就是两
+一份是学校的海克森
+然后另一份是实习了
+这两个你觉得
+我不确定我们有没有这么多空间
+你也说
+一下这两个大概是干啥的
+然后我们决定一下要不要
+写
+要结束了马上
